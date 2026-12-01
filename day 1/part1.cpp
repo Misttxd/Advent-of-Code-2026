@@ -115,6 +115,7 @@ int main(int argc, char const *argv[])
     int RESULT = numbers[0] * numbers[1] * numbers[2];
     cout <<endl<< numbers[0] << " " << numbers[1] << " " << numbers[2] << endl<<"Result: "<<RESULT << endl;
 
+    
     fclose(soubor);
     return 0;
 }
